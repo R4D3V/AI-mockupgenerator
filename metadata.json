@@ -1,0 +1,5 @@
+{
+  "name": "AI Merch Mockup Generator 4images",
+  "description": "Upload your logo, provide a text prompt, and let Gemini AI generate realistic product mockups for your merchandise. Preview and export print-ready files on demand.",
+  "requestFramePermissions": []
+}
